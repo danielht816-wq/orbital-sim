@@ -19,7 +19,7 @@ function App() {
     const [steps, setSteps] = useState(100)
     const [status, setStatus] = useState('')
     const [isRunning, setIsRunning] = useState(false)
-    const [scenarios, setScenarios] = useState<Scenario[]>([])
+    const [, setScenarios] = useState<Scenario[]>([])
     const [selectedScenario, setSelectedScenario] = useState('')
     const [positions, setPositions] = useState<Position[]>([])
     const [currentStep, setCurrentStep] = useState(1)
