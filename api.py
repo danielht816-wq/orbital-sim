@@ -15,7 +15,7 @@ class SimulationRequest(BaseModel):
 app = FastAPI()
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["https://orbital-sim-zeta.vercel.app"],
+    allow_origins=["https://orbital-sim-zeta.vercel.app", "http://localhost:5173"],
     allow_methods=["*"],
     allow_headers=["*"],
 )
