@@ -33,7 +33,7 @@ function App() {
         setStatus('Running simulation...')
 
         try {
-            const response = await fetch("https://orbital-sim.onrender.com/simulation", {
+            const response = await fetch("http://localhost:5173/simulation", {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
@@ -62,7 +62,7 @@ function App() {
 
         async function loadScenarios() {
             try {
-                const response = await fetch("https://orbital-sim.onrender.com/scenarios", {
+                const response = await fetch("http://localhost:5173/scenarios", {
                     signal: controller.signal,
                 })
 
