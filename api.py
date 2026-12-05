@@ -15,9 +15,9 @@ class SimulationRequest(BaseModel):
 app = FastAPI()
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
-    allow_methods=["GET", "POST"],
-    allow_headers=["Content-Type"],
+    allow_origins=["https://orbital-sim-zeta.vercel.app"],
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 @app.get("/health")
