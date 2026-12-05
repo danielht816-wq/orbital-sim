@@ -7,10 +7,7 @@ A C++ N-body gravity simulator that models orbital motion between stars, planets
 - N-body gravitational attraction
 - Configurable scenario files
 - Configurable simulation settings
-- Collision detection
-- Kinetic and potential energy tracking
 - CSV data export
-- Python orbit plotting and animation
 - Command-line execution
 
 ## Tech Stack
